@@ -1,0 +1,10 @@
+{
+  "name": "aegis-protocol-fps",
+  "version": "1.0.0",
+  "description": "Aegis Protocol — 3D WebGL2 First-Person Arena Shooter",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "test": "node --test tests/*.test.js"
+  }
+}
